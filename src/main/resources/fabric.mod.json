@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"esconditehorror","version":"2.0","name":"Escondite Horror","description":"Day normal, night monster. Hide under beds and in wardrobes.","authors":["AgusRoblox1604"],"license":"MIT","environment":"*","entrypoints":{"main":["com.esconditehorror.EsconditeHorrorMod"]},"depends":{"fabricloader":">=0.14.0","fabric-api":"*","minecraft":"~1.20.1"}}
